@@ -1,0 +1,1789 @@
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:24.468: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:24.510: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BNVSS2MAG28Q7XMT107N\r\nX-Runtime: 0.034457\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:24.516: Attempting to reproduce bug...
+2026-11-23 03:49:24.526: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:24.560: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BNXPFZFRPK4XMTVC9GS8\r\nX-Runtime: 0.023587\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:24.567: Done replaying sequence.
+2026-11-23 03:49:24.592: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:24.598: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:24.605: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:24.613: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:24.621: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:24.628: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:24.636: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:24.643: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:24.651: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:24.661: PayloadBodyChecker fuzzing valid True
+2026-11-23 03:49:24.670: PayloadBodyChecker fuzzing invalid True
+2026-11-23 03:49:24.679: PayloadBodyChecker start with examples True
+2026-11-23 03:49:24.688: PayloadBodyChecker size dep budget True
+2026-11-23 03:49:24.697: PayloadBodyChecker use feedback True
+2026-11-23 03:49:24.706: PayloadBodyChecker recipe None
+2026-11-23 03:49:24.712: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:24.720: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:24.727: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:24.735: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:24.742: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:24.967: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:24.977: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:24.985: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:24.994: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:25.001: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:25.008: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:25.017: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:25.023: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:25.031: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:25.039: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:25.046: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:25.054: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:25.062: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:25.072: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:25.325: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:25.362: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:25 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838BPPNFHYMKGAB2HMT230F\r\nX-Runtime: 0.027082\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:25.369: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:25.378: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:25.389: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:25.402: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:25.414: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:25.425: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:25.434: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:25.444: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:25.454: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:25.465: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:25.474: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:25.483: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:25.492: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:25.499: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:25.966: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:26.004: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:26 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="next", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: 2\r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838BQAQN4A43TXAYX2YYJ4E\r\nX-Runtime: 0.026708\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:26.009: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:26.045: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:26 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BQC5BMXNZBG1FQZ270WM\r\nX-Runtime: 0.021816\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:26.060: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:26.065: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:26.075: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:26.084: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:26.093: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:26.102: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:26.110: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:26.118: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:26.129: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:26.142: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:26.151: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:26.161: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:26.169: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:26.178: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:26.635: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:26.644: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:26.653: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:26.661: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:26.669: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:26.676: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:26.684: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:26.692: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:26.699: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:26.707: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:26.715: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:26.724: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:26.732: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:26.741: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:26.996: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:27.026: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BRAV6BC6PZ3KSBJCFB75\r\nX-Runtime: 0.021529\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:27.040: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:27.045: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:27.053: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:27.064: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:27.073: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:27.082: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:27.091: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:27.100: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:27.108: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:27.114: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:27.122: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:27.129: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:27.137: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:27.144: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:27.358: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:27.366: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:27.374: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:27.380: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:27.388: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:27.399: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:27.412: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:27.424: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:27.437: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:27.449: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:27.461: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:27.474: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:27.486: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:27.499: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:27.918: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:27.965: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BS7VGKTZPCZKNFC7FJ3P\r\nX-Runtime: 0.031566\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:27.989: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:27.998: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:28.014: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:28.027: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:28.040: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:28.053: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:28.067: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:28.080: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:28.093: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:28.106: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:28.119: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:28.133: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:28.146: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:28.159: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:28.531: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:28.542: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:28.554: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:28.565: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:28.577: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:28.588: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:28.599: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:28.610: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:28.621: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:28.634: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:28.646: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:28.657: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:28.668: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:28.680: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:29.343: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:29.403: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="next", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: 2\r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838BTMCF0R2T8VBXF4M0ZV5\r\nX-Runtime: 0.042867\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:29.414: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:29.459: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BTPK2ZNDNYYCYF7S72T8\r\nX-Runtime: 0.029227\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:29.482: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:29.489: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:29.502: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:29.516: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:29.531: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:29.544: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:29.559: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:29.570: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:29.584: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:29.597: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:29.611: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:29.624: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:29.638: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:29.650: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:30.337: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:30.348: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:30.361: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:30.373: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:30.385: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:30.396: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:30.407: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:30.419: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:30.431: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:30.442: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:30.452: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:30.463: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:30.472: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:30.481: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:30.812: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:30.851: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BW24WSXVKNW0WYKMVWN6\r\nX-Runtime: 0.027450\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:30.868: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:30.874: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:30.885: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:30.895: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:30.905: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:30.916: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:30.926: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:30.936: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:30.945: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:30.955: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:30.965: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:30.976: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:30.987: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:30.996: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:31.285: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:31.295: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:31.305: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:31.315: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:31.324: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:31.334: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:31.345: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:31.357: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:31.367: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:31.377: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:31.388: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:31.398: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:31.407: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:31.417: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:31.758: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:31.798: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:31 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BWZR2KGG01VEJRR2P6FA\r\nX-Runtime: 0.027779\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:31.816: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:31.823: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:31.835: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:31.844: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:31.856: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:31.866: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:31.877: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:31.887: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:31.898: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:31.908: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:31.919: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:31.930: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:31.940: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:31.951: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:32.250: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:32.260: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:32.271: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:32.281: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:32.293: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:32.305: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:32.316: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:32.326: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:32.337: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:32.350: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:32.362: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:32.376: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:32.387: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:32.397: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:32.702: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:32.739: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:32 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BXX79MK20AKEZX87J81X\r\nX-Runtime: 0.025953\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:32.752: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:32.758: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:32.766: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:32.776: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:32.786: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:32.795: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:32.803: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:32.812: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:32.821: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:32.829: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:32.839: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:32.848: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:32.857: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:32.867: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:33.119: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:33.128: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:33.137: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:33.147: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:33.157: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:33.166: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:33.176: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:33.185: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:33.194: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:33.202: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:33.211: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:33.220: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:33.229: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:33.238: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:33.555: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:33.593: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:33 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838BYQW363K1YWJD2ZC73FZ\r\nX-Runtime: 0.026080\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:33.614: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:33.620: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:33.632: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:33.641: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:33.651: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:33.662: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:33.672: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:33.682: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:33.692: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:33.702: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:33.711: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:33.720: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:33.730: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:33.740: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:34.027: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:34.038: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:34.047: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:34.060: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:34.069: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:34.079: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:34.089: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:34.098: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:34.108: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:34.118: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:34.127: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:34.137: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:34.147: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:34.156: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:34.751: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:34.797: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:34 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838BZXAN58JRMA6SCB7M6NM\r\nX-Runtime: 0.032477\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:34.805: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:34.851: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:34 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="next", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: 2\r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838BZZ1JT0KZRFJ33GM1NE9\r\nX-Runtime: 0.031344\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:34.860: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:34.873: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:34.885: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:34.899: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:34.911: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:34.922: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:34.933: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:34.944: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:34.955: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:34.967: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:34.977: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:34.989: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:35.000: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:35.012: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:35.910: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:35.955: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:35 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="next", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: 2\r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838C11HNH5ERGE2XQNTS423\r\nX-Runtime: 0.031202\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:35.964: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:36.011: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:36 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="next", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=2&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: 2\r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838C138YZ08YN4DQAE2MATH\r\nX-Runtime: 0.031444\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:36.020: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=1 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:36.063: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:36 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838C152BN384PAX0TW0X45T\r\nX-Runtime: 0.026533\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:36.079: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:36.085: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:36.096: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:36.108: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:36.121: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:36.132: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:36.146: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:36.159: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:36.170: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:36.182: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:36.194: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:36.204: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:36.215: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:36.226: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:37.101: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:37.111: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:37.121: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:37.131: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:37.141: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:37.150: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:37.159: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:37.170: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:37.179: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:37.189: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:37.198: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:37.210: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:37.220: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:37.229: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:37.564: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=1&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:37.604: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 532\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"18a4dda7dbe6b49a3a40a6f16f7890cb"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/commits?id=2&order=default&page=1&per_page=1&trailers=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M838C2N4HC8QX33RWYKGDFEP\r\nX-Runtime: 0.029146\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":[],"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":{},"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"}]'
+
+2026-11-23 03:49:37.613: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:37.623: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:37.634: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:37.644: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:37.653: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:37.662: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:37.672: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:37.681: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:37.691: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:37.699: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:37.710: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:37.720: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:37.730: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:37.740: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 4)
+	Request hash: 72534f4e07f4260a7c34e3e9133bf77a29161cd2
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-11-23 03:49:38.290: Sending: 'GET /api/v4/projects/2/repository/commits?per_page=0&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 03:49:38.328: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 03:49:38 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M838C3BWX09SZD3GXR6G6TRB\r\nX-Runtime: 0.025572\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-11-23 03:49:38.345: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 03:49:38.351: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 03:49:38.361: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 03:49:38.372: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 03:49:38.383: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 03:49:38.394: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 03:49:38.405: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 03:49:38.415: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 03:49:38.425: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 03:49:38.434: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 03:49:38.443: Checker: ExamplesChecker kicks in
+
+2026-11-23 03:49:38.452: Checker: ExamplesChecker kicks out
+
+2026-11-23 03:49:38.462: Checker: DataDrivenChecker kicks in
+
+2026-11-23 03:49:38.471: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 4)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'projects'
+		- restler_static_string: '/'
+		- restler_static_string: '2'
+		- restler_static_string: '/'
+		- restler_static_string: 'repository'
+		- restler_static_string: '/'
+		- restler_static_string: 'commits'
+		- restler_static_string: '?'
+		- restler_static_string: 'per_page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_fuzzable_int: ['0', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'

@@ -1,0 +1,69 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "-1"
+  ],
+  "inputs": {
+    "swagger": "cases/common/gitlab-groups-bugs.yaml",
+    "grammar": "cases/common/grammar.py",
+    "dict": "cases/dictP.json",
+    "grammar_sha256": "77b5149f9b1404c45fd7cfd0e7170999eb46fc971438532f3952b187aa261f88",
+    "swagger_sha256": "1956af5b0c782ff079ba1470d1a78359e0f5819c1df61ab375005c6a740189ee"
+  },
+  "outputs": {
+    "grammar_sha256": "568d4c26c8b3d4c68e06c7f0b82b8bcec6f45d38030aa4d9c4016502a4d78025",
+    "dict_sha256": "88dc7974fe416084b18fcb987eeaf5fdf27195bf8f30a6a55964b348c9031715"
+  },
+  "preprocessing_seconds": 0.050197,
+  "integer_params_in_spec": 3,
+  "integer_params_in_grammar": 3,
+  "selected": 2,
+  "decisions": [
+    {
+      "line": 23,
+      "endpoint": "/groups",
+      "method": "get",
+      "param": "min_access_level",
+      "selected": false,
+      "reason": "no declared bounds and name is not pagination/size-like"
+    },
+    {
+      "line": 26,
+      "endpoint": "/groups",
+      "method": "get",
+      "param": "per_page",
+      "selected": true,
+      "reason": "name matches pagination/size pattern",
+      "tag": "bi_get_groups_per_page",
+      "candidates": [
+        "1",
+        "10",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 29,
+      "endpoint": "/groups",
+      "method": "get",
+      "param": "page",
+      "selected": true,
+      "reason": "name matches pagination/size pattern",
+      "tag": "bi_get_groups_page",
+      "candidates": [
+        "1",
+        "10",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /groups": 8
+  },
+  "combination_space_after": {
+    "GET /groups": 18
+  },
+  "engine_max_combinations": 20
+}

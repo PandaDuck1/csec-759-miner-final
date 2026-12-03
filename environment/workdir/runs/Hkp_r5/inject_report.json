@@ -1,0 +1,67 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "0",
+    "-1"
+  ],
+  "extremes": null,
+  "inputs": {
+    "swagger": "/home/MINER/workdir/run/cases/heldout/specs/Hk.yaml",
+    "grammar": "/home/MINER/workdir/run/cases/heldout/compiled/Hk/grammar.py",
+    "dict": "/home/MINER/workdir/run/cases/dictP.json",
+    "grammar_sha256": "9174e0149c5684efc1af536244d459560d6ee82e6b518b3f55521510a2c48ed0",
+    "swagger_sha256": "c7b46083d8c81843347197a9a6fb7fda2d3322d8e7c28dde421a2b6635ffaad7"
+  },
+  "outputs": {
+    "grammar_sha256": "be5e988d22cb49814ff20e7a91f99b3e953f889214ee86097b46a0da5e530200",
+    "dict_sha256": "322dca584bdec75aa06eadac9b33803e56a8ef6d1622458b71d592eae31f6ee6"
+  },
+  "preprocessing_seconds": 0.025194,
+  "integer_params_in_spec": 1,
+  "integer_params_in_grammar": 1,
+  "decisions_by_location": {
+    "query": {
+      "total": 1,
+      "selected": 1
+    },
+    "body": {
+      "total": 0,
+      "selected": 0
+    },
+    "path": {
+      "total": 0,
+      "selected": 0
+    }
+  },
+  "selected": 1,
+  "decisions": [
+    {
+      "line": 20,
+      "endpoint": "/projects",
+      "method": "get",
+      "param": "min_access_level",
+      "loc": "query",
+      "selected": true,
+      "reason": "spec declares minimum/maximum",
+      "tag": "bi_get_projects_min_access_level",
+      "candidates": [
+        "1",
+        "10",
+        "0",
+        "-1",
+        "9",
+        "50",
+        "51"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /projects": 2
+  },
+  "combination_space_after": {
+    "GET /projects": 7
+  },
+  "engine_max_combinations": 20
+}

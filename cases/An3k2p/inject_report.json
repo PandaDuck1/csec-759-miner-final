@@ -1,0 +1,104 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "0",
+    "-1"
+  ],
+  "extremes": null,
+  "inputs": {
+    "swagger": "/home/MINER/workdir/run/cases/scaling/specs/A_n3.yaml",
+    "grammar": "/home/MINER/workdir/run/cases/scaling/compiled/A_n3/grammar.py",
+    "dict": "/home/MINER/workdir/run/cases/scaling/dict_k2_nozero.json",
+    "grammar_sha256": "d712d5f6b1b62930a001d79ab077434b2746b03e043b3a58479f70564f93632d",
+    "swagger_sha256": "c2c972654540c0029f8ec7b32478e5d58c559be57ba532d8b00ac31c6c785c08"
+  },
+  "outputs": {
+    "grammar_sha256": "728243be9ca46a354c929ee2ac75b4da36fd8df51e1a3d779d821bc8acb80050",
+    "dict_sha256": "2be7ccf4d6ff66f6a56139a978102d6e2de2fed951767639a29c86a7294c3f4e"
+  },
+  "preprocessing_seconds": 0.023231,
+  "integer_params_in_spec": 3,
+  "integer_params_in_grammar": 3,
+  "decisions_by_location": {
+    "query": {
+      "total": 3,
+      "selected": 3
+    },
+    "body": {
+      "total": 0,
+      "selected": 0
+    },
+    "path": {
+      "total": 0,
+      "selected": 0
+    }
+  },
+  "selected": 3,
+  "decisions": [
+    {
+      "line": 20,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "p1",
+      "loc": "query",
+      "selected": true,
+      "reason": "spec declares minimum/maximum",
+      "tag": "bi_get_items_p1",
+      "candidates": [
+        "1",
+        "2",
+        "0",
+        "-1",
+        "1000",
+        "1001"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 23,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "p2",
+      "loc": "query",
+      "selected": true,
+      "reason": "spec declares minimum/maximum",
+      "tag": "bi_get_items_p2",
+      "candidates": [
+        "1",
+        "2",
+        "0",
+        "-1",
+        "1000",
+        "1001"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 26,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "p3",
+      "loc": "query",
+      "selected": true,
+      "reason": "spec declares minimum/maximum",
+      "tag": "bi_get_items_p3",
+      "candidates": [
+        "1",
+        "2",
+        "0",
+        "-1",
+        "1000",
+        "1001"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /items": 8
+  },
+  "combination_space_after": {
+    "GET /items": 216
+  },
+  "engine_max_combinations": 20
+}

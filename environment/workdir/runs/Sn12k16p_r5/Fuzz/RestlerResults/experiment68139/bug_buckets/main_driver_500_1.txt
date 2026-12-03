@@ -1,0 +1,41 @@
+################################################################################
+ main_driver_500
+
+ Hash: main_driver_500_070f35ffe6c5f93809d3d93aa4d5ae482762d78e
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/v4/items?p1=15&q1=8&q2=15&q3=1&q4=3&q5=14&q6=1&q7=1&q8=16&q9=8&q10=10&q11=13 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 21:48:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+-> GET /api/v4/items?p1=7&q1=14&q2=14&q3=15&q4=15&q5=1&q6=13&q7=3&q8=11&q9=5&q10=6&q11=11 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 21:48:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+-> GET /api/v4/items?p1=-1&q1=9&q2=8&q3=4&q4=4&q5=1&q6=14&q7=1&q8=10&q9=6&q10=1&q11=8 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 21:48:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+-> GET /api/v4/items?p1=1&q1=9&q2=16&q3=14&q4=7&q5=14&q6=2&q7=11&q8=6&q9=16&q10=12&q11=15 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 21:48:25 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+-> GET /api/v4/items?p1=0&q1=8&q2=10&q3=10&q4=3&q5=6&q6=12&q7=10&q8=5&q9=13&q10=5&q11=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 21:48:25 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+

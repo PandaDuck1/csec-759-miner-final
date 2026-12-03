@@ -1,0 +1,81 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "0",
+    "-1"
+  ],
+  "extremes": null,
+  "inputs": {
+    "swagger": "/home/MINER/workdir/run/cases/heldout/specs/Hb.yaml",
+    "grammar": "/home/MINER/workdir/run/cases/heldout/compiled/Hb/grammar.py",
+    "dict": "/home/MINER/workdir/run/cases/dictP.json",
+    "grammar_sha256": "58aab16db3a091ab25ce8c286a8b6eb5dff8798f1c9fab0beaf4e6971100c17c",
+    "swagger_sha256": "70eb8544a32a9c5e51879ca913aede7c5965a7d25e3700488f46a257f2272d51"
+  },
+  "outputs": {
+    "grammar_sha256": "660e9292be76fc490afdbbb65498ab0686aa7959824bbfd069d20bba6036a770",
+    "dict_sha256": "fe2873ac3b01b69ad4fe7f0f2a831e55b57c2daac55f5c5f7603e80e5a264e9f"
+  },
+  "preprocessing_seconds": 0.025926,
+  "integer_params_in_spec": 2,
+  "integer_params_in_grammar": 2,
+  "decisions_by_location": {
+    "query": {
+      "total": 2,
+      "selected": 2
+    },
+    "body": {
+      "total": 0,
+      "selected": 0
+    },
+    "path": {
+      "total": 0,
+      "selected": 0
+    }
+  },
+  "selected": 2,
+  "decisions": [
+    {
+      "line": 26,
+      "endpoint": "/projects/2/repository/branches",
+      "method": "get",
+      "param": "per_page",
+      "loc": "query",
+      "selected": true,
+      "reason": "name matches pagination/size pattern",
+      "tag": "bi_get_projects_2_repository_branches_per_page",
+      "candidates": [
+        "1",
+        "10",
+        "0",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 29,
+      "endpoint": "/projects/2/repository/branches",
+      "method": "get",
+      "param": "page",
+      "loc": "query",
+      "selected": true,
+      "reason": "name matches pagination/size pattern",
+      "tag": "bi_get_projects_2_repository_branches_page",
+      "candidates": [
+        "1",
+        "10",
+        "0",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /projects/2/repository/branches": 4
+  },
+  "combination_space_after": {
+    "GET /projects/2/repository/branches": 16
+  },
+  "engine_max_combinations": 20
+}

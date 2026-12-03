@@ -1,0 +1,1880 @@
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:27.650: Sending: 'GET /api/v4/items?p1=4&q1=4&q2=6&q3=2&q4=2&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:27.655: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:27.662: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:27.669: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:27.677: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:27.685: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:27.692: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:27.700: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:27.708: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:27.716: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:27.724: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:27.733: PayloadBodyChecker fuzzing valid True
+2026-11-23 14:33:27.740: PayloadBodyChecker fuzzing invalid True
+2026-11-23 14:33:27.747: PayloadBodyChecker start with examples True
+2026-11-23 14:33:27.755: PayloadBodyChecker size dep budget True
+2026-11-23 14:33:27.762: PayloadBodyChecker use feedback True
+2026-11-23 14:33:27.770: PayloadBodyChecker recipe None
+2026-11-23 14:33:27.776: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:27.783: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:27.790: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:27.798: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:27.805: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:28.357: Sending: 'GET /api/v4/items?p1=1001&q1=4&q2=3&q3=7&q4=3&q5=6 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:28.364: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:28 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:28.372: Sending: 'GET /api/v4/items?p1=3&q1=2&q2=2&q3=8&q4=5&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:28.381: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:28 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:28.389: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:28.396: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:28.404: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:28.411: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:28.419: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:28.428: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:28.435: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:28.444: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:28.451: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:28.459: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:28.466: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:28.475: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:28.482: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:28.492: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:29.254: Sending: 'GET /api/v4/items?p1=8&q1=3&q2=5&q3=1&q4=1&q5=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:29.263: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:29.271: Sending: 'GET /api/v4/items?p1=1000&q1=1&q2=1&q3=7&q4=6&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:29.279: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:29.287: Sending: 'GET /api/v4/items?p1=7&q1=6&q2=8&q3=1&q4=7&q5=6 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:29.295: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:29.305: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:29.312: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:29.321: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:29.330: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:29.338: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:29.347: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:29.355: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:29.363: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:29.371: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:29.381: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:29.389: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:29.398: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:29.406: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:29.414: Checker: DataDrivenChecker kicks out
+
+
+Generation-4: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:30.441: Sending: 'GET /api/v4/items?p1=-1&q1=2&q2=8&q3=1&q4=2&q5=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:30.450: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:30.459: Sending: 'GET /api/v4/items?p1=7&q1=1&q2=1&q3=8&q4=8&q5=8 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:30.466: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:30.475: Sending: 'GET /api/v4/items?p1=5&q1=2&q2=1&q3=1&q4=2&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:30.483: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:30.491: Sending: 'GET /api/v4/items?p1=1&q1=4&q2=5&q3=7&q4=1&q5=7 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:30.500: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:30.508: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:30.516: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:30.525: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:30.533: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:30.541: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:30.551: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:30.559: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:30.568: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:30.576: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:30.585: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:30.593: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:30.602: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:30.611: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:30.619: Checker: DataDrivenChecker kicks out
+
+
+Generation-5: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 5 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:31.957: Sending: 'GET /api/v4/items?p1=3&q1=3&q2=5&q3=7&q4=2&q5=6 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:31.970: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:31 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:31.983: Sending: 'GET /api/v4/items?p1=6&q1=8&q2=6&q3=8&q4=6&q5=3 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:31.995: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:31 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:32.005: Sending: 'GET /api/v4/items?p1=1001&q1=5&q2=5&q3=4&q4=4&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:32.014: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:32 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:32.024: Sending: 'GET /api/v4/items?p1=1000&q1=8&q2=1&q3=2&q4=1&q5=3 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:32.034: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:32 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:32.043: Sending: 'GET /api/v4/items?p1=-1&q1=8&q2=4&q3=3&q4=6&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:32.053: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:32 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:32.062: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:32.071: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:32.080: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:32.090: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:32.099: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:32.108: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:32.118: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:32.129: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:32.138: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:32.147: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:32.156: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:32.166: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:32.175: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:32.184: Checker: DataDrivenChecker kicks out
+
+
+Generation-5: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 5 (Remaining candidate combinations: 19)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:33.610: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:33.619: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:33.627: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:33.635: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:33.644: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:33.653: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:33.661: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:33.670: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:33.680: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:33.690: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:33.700: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:33.709: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:33.718: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:33.727: Checker: DataDrivenChecker kicks out
+
+
+Generation-5: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 5 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:35.165: Sending: 'GET /api/v4/items?p1=1&q1=8&q2=4&q3=3&q4=4&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:35.175: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:35 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:35.186: Sending: 'GET /api/v4/items?p1=6&q1=8&q2=3&q3=3&q4=4&q5=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:35.195: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:35 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:35.205: Sending: 'GET /api/v4/items?p1=4&q1=1&q2=3&q3=8&q4=7&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:35.214: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:35 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:35.224: Sending: 'GET /api/v4/items?p1=5&q1=2&q2=7&q3=5&q4=5&q5=8 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:35.233: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:35 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:35.243: Sending: 'GET /api/v4/items?p1=6&q2=5&q3=7&q4=7&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:35.253: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:35 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:35.264: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:35.273: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:35.284: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:35.294: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:35.304: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:35.314: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:35.324: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:35.333: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:35.343: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:35.354: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:35.363: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:35.374: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:35.384: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:35.393: Checker: DataDrivenChecker kicks out
+
+
+Generation-6: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 5 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 6 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:37.214: Sending: 'GET /api/v4/items?p1=6&q1=6&q2=1&q3=6&q4=3&q5=3 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:37.222: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:37.232: Sending: 'GET /api/v4/items?p1=2&q1=4&q2=7&q3=6&q4=4&q5=8 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:37.243: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:37.253: Sending: 'GET /api/v4/items?p1=5&q1=2&q2=6&q3=8&q4=8&q5=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:37.263: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:37.273: Sending: 'GET /api/v4/items?p1=1&q1=7&q2=3&q3=4&q4=2&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:37.284: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:37.295: Sending: 'GET /api/v4/items?p1=6&q1=2&q2=6&q3=8&q4=8&q5=3 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:37.307: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:37.317: Sending: 'GET /api/v4/items?p1=2&q1=5&q2=2&q3=8&q4=2&q5=5 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:37.328: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:37.339: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:37.348: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:37.358: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:37.369: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:37.380: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:37.391: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:37.401: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:37.412: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:37.422: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:37.432: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:37.443: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:37.454: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:37.465: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:37.474: Checker: DataDrivenChecker kicks out
+
+
+Generation-7: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 5 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 6 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 7 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:39.552: Sending: 'GET /api/v4/items?p1=-1&q1=6&q2=1&q3=4&q4=8&q5=8 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.561: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:39.570: Sending: 'GET /api/v4/items?p1=1&q1=2&q2=6&q3=6&q4=4&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.578: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:39.587: Sending: 'GET /api/v4/items?p1=1001&q1=1&q2=5&q3=5&q4=2&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.595: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:39.604: Sending: 'GET /api/v4/items?p1=7&q1=3&q2=7&q3=1&q4=2&q5=6 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.613: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:39.624: Sending: 'GET /api/v4/items?p1=1&q1=4&q2=1&q3=8&q4=8&q5=7 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.633: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:39.644: Sending: 'GET /api/v4/items?p1=1001&q1=7&q2=7&q3=8&q4=4&q5=4 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.652: Received: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+2026-11-23 14:33:39.662: Sending: 'GET /api/v4/items?p1=4&q1=7&q2=3&q3=5&q4=5&q5=7 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:39.671: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 14:33:39.682: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:39.693: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:39.702: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:39.712: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:39.720: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 14:33:39.730: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 14:33:39.740: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 14:33:39.749: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 14:33:39.758: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 14:33:39.768: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 14:33:39.777: Checker: ExamplesChecker kicks in
+
+2026-11-23 14:33:39.786: Checker: ExamplesChecker kicks out
+
+2026-11-23 14:33:39.797: Checker: DataDrivenChecker kicks in
+
+2026-11-23 14:33:39.806: Checker: DataDrivenChecker kicks out
+
+
+Generation-8: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 5 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 6 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 7 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 8 (Remaining candidate combinations: 20)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_custom_payload: ['1', '2', '3', '4', '5', '6', '7', '8', '0', '-1', '1000', '1001']
+		- restler_static_string: '&'
+		- restler_static_string: 'q1='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q2='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q3='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q4='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: '&'
+		- restler_static_string: 'q5='
+		+ restler_fuzzable_int: ['1', '2', '3', '4', '5', '6', '7', '8']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 14:33:41.951: Sending: 'GET /api/v4/items?p1=0&q1=7&q2=7&q3=4&q4=5&q5=7 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 14:33:41.959: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 14:33:41 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 14:33:41.979: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 14:33:41.984: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 14:33:41.993: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 14:33:42.003: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 14:33:42.012: Checker: UseAfterFreeChecker kicks in
+

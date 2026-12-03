@@ -1,0 +1,1566 @@
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:36.578: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=30&per_page=20&page=20&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:36.610: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:36 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=30&order_by=name&owned=true&page=1&per_page=20&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=30&order_by=name&owned=true&page=1&per_page=20&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 20\r\nX-Per-Page: 20\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQXQEAXNVWF9H8FA4FPJSF\r\nX-Runtime: 0.020470\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:36.617: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:36.630: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:36.641: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:36.651: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:36.661: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:36.672: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:36.685: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:36.695: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:36.711: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:36.732: PayloadBodyChecker fuzzing valid True
+2026-10-25 14:37:36.744: PayloadBodyChecker fuzzing invalid True
+2026-10-25 14:37:36.755: PayloadBodyChecker start with examples True
+2026-10-25 14:37:36.764: PayloadBodyChecker size dep budget True
+2026-10-25 14:37:36.775: PayloadBodyChecker use feedback True
+2026-10-25 14:37:36.784: PayloadBodyChecker recipe None
+2026-10-25 14:37:36.792: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:36.802: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:36.816: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:36.826: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:36.836: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:37.653: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=-1&per_page=0&page=0&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:37.672: Received: 'HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 56\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Request-Id: 01M5SQXRFYWBKCNFPCENV7NJ09\r\nX-Runtime: 0.007702\r\n\r\n{"error":"min_access_level does not have a valid value"}'
+
+2026-10-25 14:37:37.680: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=1&per_page=50&page=1&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:37.699: Received: 'HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:37 GMT\r\nContent-Type: application/json\r\nContent-Length: 56\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Request-Id: 01M5SQXRGTAZQBV8Q97SG305PF\r\nX-Runtime: 0.007264\r\n\r\n{"error":"min_access_level does not have a valid value"}'
+
+2026-10-25 14:37:37.707: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:37.717: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:37.733: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:37.742: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:37.752: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:37.760: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:37.772: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:37.780: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:37.796: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:37.805: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:37.817: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:37.826: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:37.838: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:37.847: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 19)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:38.674: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:38.685: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:38.695: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:38.706: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:38.716: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:38.728: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:38.737: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:38.749: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:38.758: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:38.769: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:38.778: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:38.791: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:38.800: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:38.812: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:39.260: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=0&per_page=30&page=20&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:39.278: Received: 'HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:39 GMT\r\nContent-Type: application/json\r\nContent-Length: 56\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Request-Id: 01M5SQXT248KNV8V0WHG2N8EMA\r\nX-Runtime: 0.007458\r\n\r\n{"error":"min_access_level does not have a valid value"}'
+
+2026-10-25 14:37:39.284: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:39.293: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:39.303: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:39.312: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:39.321: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:39.330: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:39.339: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:39.348: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:39.356: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:39.365: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:39.375: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:39.384: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:39.392: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:39.401: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 19)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:39.786: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:39.794: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:39.805: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:39.814: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:39.823: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:39.832: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:39.841: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:39.851: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:39.859: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:39.868: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:39.877: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:39.886: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:39.895: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:39.903: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:40.339: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=40&per_page=50&page=20&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:40.369: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:40 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=40&order_by=name&owned=true&page=1&per_page=50&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=40&order_by=name&owned=true&page=1&per_page=50&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 20\r\nX-Per-Page: 50\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQXV3VABBMNGF81QBY4VNF\r\nX-Runtime: 0.019948\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:40.376: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:40.387: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:40.399: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:40.407: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:40.416: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:40.426: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:40.436: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:40.445: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:40.454: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:40.463: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:40.472: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:40.483: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:40.493: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:40.502: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:41.289: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=30&per_page=-1&page=-1&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:41.320: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:41 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=30&order_by=name&owned=true&page=1&per_page=20&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=30&order_by=name&owned=true&page=1&per_page=20&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 20\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQXW1H2R8K5P8MMN08VK8H\r\nX-Runtime: 0.019820\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:41.328: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=10&per_page=999999&page=50&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:41.361: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:41 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=10&order_by=name&owned=true&page=1&per_page=100&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=10&order_by=name&owned=true&page=1&per_page=100&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 50\r\nX-Per-Page: 100\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQXW2VEFM8W4357XZ8YF22\r\nX-Runtime: 0.019355\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:41.368: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:41.379: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:41.392: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:41.403: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:41.420: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:41.430: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:41.440: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:41.450: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:41.466: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:41.479: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:41.491: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:41.500: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:41.515: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:41.524: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:42.809: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=10&per_page=50&page=0&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:42.839: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:42 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=10&order_by=name&owned=true&page=1&per_page=50&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=10&order_by=name&owned=true&page=1&per_page=50&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 50\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQXXH2NDG9WWEA5MPNQMPD\r\nX-Runtime: 0.018274\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:42.847: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=1&per_page=50&page=10&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:42.870: Received: 'HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:42 GMT\r\nContent-Type: application/json\r\nContent-Length: 56\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Request-Id: 01M5SQXXJD5A2ZD23BSB0BMPY5\r\nX-Runtime: 0.006779\r\n\r\n{"error":"min_access_level does not have a valid value"}'
+
+2026-10-25 14:37:42.877: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=1&per_page=20&page=20&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:42.900: Received: 'HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:42 GMT\r\nContent-Type: application/json\r\nContent-Length: 56\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Request-Id: 01M5SQXXKAYJ29MJDFJF3C772W\r\nX-Runtime: 0.007336\r\n\r\n{"error":"min_access_level does not have a valid value"}'
+
+2026-10-25 14:37:42.907: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:42.917: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:42.927: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:42.940: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:42.953: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:42.968: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:42.978: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:42.987: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:42.999: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:43.009: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:43.020: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:43.029: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:43.042: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:43.053: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 19)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:44.009: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:44.019: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:44.027: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:44.036: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:44.045: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:44.053: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:44.061: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:44.069: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:44.077: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:44.085: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:44.091: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:44.100: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:44.107: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:44.114: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:44.470: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=50&per_page=40&page=-1&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:44.496: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:44 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=50&order_by=name&owned=true&page=1&per_page=40&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=50&order_by=name&owned=true&page=1&per_page=40&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 40\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQXZ4X1V9TXVGW76MKZNVH\r\nX-Runtime: 0.016971\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:44.503: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:44.512: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:44.521: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:44.530: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:44.538: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:44.546: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:44.554: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:44.563: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:44.571: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:44.579: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:44.588: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:44.596: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:44.605: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:44.613: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:45.364: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=10&per_page=0&page=20&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:45.393: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:45 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M5SQY00XYFPK95P8WA66GP3T\r\nX-Runtime: 0.017388\r\n\r\n{"message":"500 Internal Server Error"}'
+
+2026-10-25 14:37:45.416: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:45.422: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:45.432: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:45.441: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:45.451: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:45.462: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:45.472: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:45.481: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:45.491: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:45.501: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:45.511: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:45.521: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:45.532: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:45.540: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:46.473: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=20&per_page=20&page=0&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:46.504: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:46 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=20&order_by=name&owned=true&page=1&per_page=20&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=20&order_by=name&owned=true&page=1&per_page=20&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 20\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQY13KYXQAXN53RPDD4ZCQ\r\nX-Runtime: 0.019056\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:46.512: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=10&per_page=1&page=50&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:46.546: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:46 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=10&order_by=name&owned=true&page=1&per_page=1&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=10&order_by=name&owned=true&page=1&per_page=1&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 50\r\nX-Per-Page: 1\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQY14WEE91TGWG2ABBKRT3\r\nX-Runtime: 0.019492\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:46.553: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:46.565: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:46.577: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:46.589: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:46.605: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:46.618: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:46.637: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:46.648: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:46.660: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:46.671: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:46.681: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:46.693: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:46.705: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:46.716: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 20)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:48.320: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=40&per_page=999999&page=1&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:48.352: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:48 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=40&order_by=name&owned=true&page=1&per_page=100&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=40&order_by=name&owned=true&page=1&per_page=100&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 100\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQY2X7J0H5KK0EDVS14PQ7\r\nX-Runtime: 0.022479\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:48.359: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=40&per_page=10&page=1&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:48.391: Received: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:48 GMT\r\nContent-Type: application/json\r\nContent-Length: 2\r\nConnection: keep-alive\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"4f53cda18c2baa0c0354bb5f9a3ecbe5"\r\nLink: <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=40&order_by=name&owned=true&page=1&per_page=10&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="first", <http://gitlab.local:8929/api/v4/groups?all_available=true&min_access_level=40&order_by=name&owned=true&page=1&per_page=10&search=fuzzstring&sort=asc&statistics=true&top_level_only=true&with_custom_attributes=false>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 10\r\nX-Prev-Page: \r\nX-Request-Id: 01M5SQY2YHVGTEZSPPV1GAKZ92\r\nX-Runtime: 0.019162\r\nX-Total: 0\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[]'
+
+2026-10-25 14:37:48.399: Sending: 'GET /api/v4/groups?statistics=true&min_access_level=-1&per_page=30&page=40&owned=true&top_level_only=true&search=fuzzstring&all_available=true HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-10-25 14:37:48.418: Received: 'HTTP/1.1 400 Bad Request\r\nServer: nginx\r\nDate: Sun, 25 Oct 2026 14:37:48 GMT\r\nContent-Type: application/json\r\nContent-Length: 56\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Request-Id: 01M5SQY2ZRFBPZPYYFDTQXSJN9\r\nX-Runtime: 0.007213\r\n\r\n{"error":"min_access_level does not have a valid value"}'
+
+2026-10-25 14:37:48.425: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:48.434: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:48.446: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:48.456: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:48.466: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:48.475: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:48.485: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:48.495: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:48.505: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:48.514: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:48.525: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:48.535: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:48.554: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:48.564: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 20)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 19)
+	Request hash: ad767e3ac0d8c80d24854a6c6f3841ca01a137fb
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'groups'
+		- restler_static_string: '?'
+		- restler_static_string: 'statistics='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'min_access_level='
+		+ restler_fuzzable_int: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'per_page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'page='
+		+ restler_custom_payload: ['0', '1', '10', '20', '30', '40', '50', '-1', '999999']
+		- restler_static_string: '&'
+		- restler_static_string: 'owned='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'top_level_only='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: '&'
+		- restler_static_string: 'search='
+		- restler_fuzzable_string: 'fuzzstring'
+		- restler_static_string: '&'
+		- restler_static_string: 'all_available='
+		- restler_fuzzable_bool: 'true'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: gitlab.local:8929\r\n'
+		+ restler_refreshable_authentication_token: ['token_refresh_cmd', 'token_refresh_interval']
+		- restler_static_string: '\r\n'
+
+2026-10-25 14:37:50.249: Checker: LeakageRuleChecker kicks in
+
+2026-10-25 14:37:50.260: Checker: LeakageRuleChecker kicks out
+
+2026-10-25 14:37:50.269: Checker: ResourceHierarchyChecker kicks in
+
+2026-10-25 14:37:50.288: Checker: ResourceHierarchyChecker kicks out
+
+2026-10-25 14:37:50.299: Checker: UseAfterFreeChecker kicks in
+
+2026-10-25 14:37:50.314: Checker: UseAfterFreeChecker kicks out
+
+2026-10-25 14:37:50.325: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-10-25 14:37:50.338: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-10-25 14:37:50.348: Checker: PayloadBodyChecker kicks in
+
+2026-10-25 14:37:50.364: Checker: PayloadBodyChecker kicks out
+
+2026-10-25 14:37:50.377: Checker: ExamplesChecker kicks in
+
+2026-10-25 14:37:50.387: Checker: ExamplesChecker kicks out
+
+2026-10-25 14:37:50.397: Checker: DataDrivenChecker kicks in
+
+2026-10-25 14:37:50.412: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 20)

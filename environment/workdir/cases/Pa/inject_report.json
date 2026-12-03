@@ -1,0 +1,80 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "all",
+  "boundaries": [
+    "0",
+    "-1"
+  ],
+  "inputs": {
+    "swagger": "cases/common/gitlab-groups-bugs.yaml",
+    "grammar": "cases/common/grammar.py",
+    "dict": "cases/dictP.json",
+    "grammar_sha256": "77b5149f9b1404c45fd7cfd0e7170999eb46fc971438532f3952b187aa261f88",
+    "swagger_sha256": "1956af5b0c782ff079ba1470d1a78359e0f5819c1df61ab375005c6a740189ee"
+  },
+  "outputs": {
+    "grammar_sha256": "c006ccbceb35cd4ebd96ffc6f3633f7520b9e656a7dcb58e554278cf752f85c4",
+    "dict_sha256": "c35890153b043baeceb1214f9989ffb5a51821b0be429005b54d2852a3eefe53"
+  },
+  "preprocessing_seconds": 0.047946,
+  "integer_params_in_spec": 3,
+  "integer_params_in_grammar": 3,
+  "selected": 3,
+  "decisions": [
+    {
+      "line": 23,
+      "endpoint": "/groups",
+      "method": "get",
+      "param": "min_access_level",
+      "selected": true,
+      "reason": "mode=all (scoping disabled)",
+      "tag": "bi_get_groups_min_access_level",
+      "candidates": [
+        "1",
+        "10",
+        "0",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 26,
+      "endpoint": "/groups",
+      "method": "get",
+      "param": "per_page",
+      "selected": true,
+      "reason": "mode=all (scoping disabled)",
+      "tag": "bi_get_groups_per_page",
+      "candidates": [
+        "1",
+        "10",
+        "0",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 29,
+      "endpoint": "/groups",
+      "method": "get",
+      "param": "page",
+      "selected": true,
+      "reason": "mode=all (scoping disabled)",
+      "tag": "bi_get_groups_page",
+      "candidates": [
+        "1",
+        "10",
+        "0",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /groups": 8
+  },
+  "combination_space_after": {
+    "GET /groups": 64
+  },
+  "engine_max_combinations": 20
+}

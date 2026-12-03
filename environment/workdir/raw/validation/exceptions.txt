@@ -1,0 +1,29 @@
+root@7cdb6af2ae2d:/home/MINER/workdir/run# for q in "per_page=0" "page=0" "page=-1" "per_page=-1&page=1" "per_page=-1&page=10" "per_page=10&page=0" "per_page=2147483647" "per_page=2147483648" "page=2147483647" "page=2147483648" "page=-2147483648"; do
+>   printf 'commits %-24s ' "$q"; curl -s -o /dev/null -w '%{http_code}\n' -H "PRIVATE-TOKEN: $GITLAB_TOKEN" "$B/projects/2/repository/commits?$q"
+> done
+commits per_page=0               500
+commits page=0                   500
+commits page=-1                  500
+commits per_page=-1&page=1       200
+commits per_page=-1&page=10      500
+commits per_page=10&page=0       500
+commits per_page=2147483647      200
+commits per_page=2147483648      500
+commits page=2147483647          500
+commits page=2147483648          500
+commits page=-2147483648         500
+
+root@7cdb6af2ae2d:/home/MINER/workdir/run# for q in "per_page=0" "per_page=-1" "page=0"; do
+>   printf 'branches %-23s ' "$q"; curl -s -o /dev/null -w '%{http_code}\n' -H "PRIVATE-TOKEN: $GITLAB_TOKEN" "$B/projects/2/repository/branches?$q"
+> done
+branches per_page=0              500
+branches per_page=-1             200
+branches page=0                  200
+
+root@gitlab:/var/log/gitlab/gitlab-rails# grep -o '"exception.class":"[^"]*","exception.message":"[^"]*","exception.backtrace":\["[^"]*"' /var/log/gitlab/gitlab-rails/exceptions_json.log | sed 's/[0-9]\{6,\}/N/g' | sort | uniq -c
+    660 "exception.class":"ArgumentError","exception.message":"attempt to take negative size","exception.backtrace":["lib/api/commits.rb:74:in `block (2 levels) in \u003cclass:Commits\u003e'"
+    884 "exception.class":"ArgumentError","exception.message":"invalid Repository#log limit: 0","exception.backtrace":["lib/gitlab/git/repository.rb:349:in `log'"
+    480 "exception.class":"Kaminari::ZeroPerPageOperation","exception.message":"Current page was incalculable. Perhaps you called .per(0)?","exception.backtrace":["lib/gitlab/pagination/offset_pagination.rb:59:in `add_pagination_headers'"
+     37 "exception.class":"RangeError","exception.message":"integer -N too small to convert to `int'","exception.backtrace":["lib/gitlab/gitaly_client/commit_service.rb:341:in `initialize'"
+     41 "exception.class":"RangeError","exception.message":"integer N too big to convert to `int'","exception.backtrace":["lib/gitlab/gitaly_client/commit_service.rb:341:in `initialize'"
+root@gitlab:/var/log/gitlab/gitlab-rails#

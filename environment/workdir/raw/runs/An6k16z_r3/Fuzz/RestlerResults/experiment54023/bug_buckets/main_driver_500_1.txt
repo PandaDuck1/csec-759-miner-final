@@ -1,0 +1,51 @@
+################################################################################
+ main_driver_500
+
+ Hash: main_driver_500_070f35ffe6c5f93809d3d93aa4d5ae482762d78e
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/v4/items?p1=8&p2=3&p3=16&p4=6&p5=0&p6=9 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+-> GET /api/v4/items?p1=6&p2=8&p3=8&p4=0&p5=10&p6=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+-> GET /api/v4/items?p1=2&p2=1&p3=6&p4=12&p5=16&p6=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+-> GET /api/v4/items?p1=13&p2=5&p3=15&p4=0&p5=9&p6=10 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 400 Bad Request\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 26\r\n\r\n{"message": "bad request"}'
+
+-> GET /api/v4/items?p1=7&p2=16&p3=14&p4=1&p5=4&p6=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+-> GET /api/v4/items?p1=4&p2=12&p3=4&p4=3&p5=5&p6=7 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+-> GET /api/v4/items?p1=5&p2=3&p3=15&p4=5&p5=11&p6=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:43:15 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+

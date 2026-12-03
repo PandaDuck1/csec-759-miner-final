@@ -1,0 +1,67 @@
+swagger: "2.0"
+info:
+  title: GitLab Groups API (minimal, bug #3/#4 reproduction subset)
+  description: >
+    Minimal spec covering only GET /groups, targeting Table 5/6 bug #3
+    ("List groups with 2 parameters 'statistics' and 'min_access_level'")
+    and bug #4 ("Use <'per_page', '0'> pair in the request"). Both are
+    single-request bugs on the same endpoint, so one grammar covers both.
+  version: "v4-subset-groups-bugs"
+host: gitlab.local:8929
+basePath: /api/v4
+schemes:
+  - http
+consumes:
+  - application/json
+produces:
+  - application/json
+securityDefinitions:
+  PrivateToken:
+    type: apiKey
+    name: PRIVATE-TOKEN
+    in: header
+security:
+  - PrivateToken: []
+
+paths:
+  /groups:
+    get:
+      operationId: listGroups
+      parameters:
+        - name: statistics
+          in: query
+          type: boolean
+          required: false
+        - name: min_access_level
+          in: query
+          type: integer
+          required: false
+        - name: per_page
+          in: query
+          type: integer
+          required: false
+        - name: page
+          in: query
+          type: integer
+          required: false
+        - name: owned
+          in: query
+          type: boolean
+          required: false
+        - name: top_level_only
+          in: query
+          type: boolean
+          required: false
+        - name: search
+          in: query
+          type: string
+          required: false
+        - name: all_available
+          in: query
+          type: boolean
+          required: false
+      responses:
+        '200':
+          description: OK
+        '500':
+          description: Internal Server Error (this is the bug we're targeting)

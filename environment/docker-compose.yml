@@ -1,0 +1,65 @@
+version: "3.8"
+
+services:
+  gitlab:
+    image: gitlab/gitlab-ce:14.1.0-ce.0
+    hostname: gitlab.local
+    container_name: a3-gitlab
+    networks:
+      default:
+        aliases:
+          - gitlab.local
+    restart: unless-stopped
+    shm_size: "256m"
+    ports:
+      - "8929:8929"   # nginx inside the container listens on whatever port
+    environment:
+      GITLAB_OMNIBUS_CONFIG: |
+        external_url 'http://gitlab.local:8929'
+        gitlab_rails['gitlab_shell_ssh_port'] = 2289
+        # Cuts startup time / RAM a bit for a course VM; document this deviation.
+        prometheus_monitoring['enable'] = false
+        gitlab_rails['usage_ping_enabled'] = false
+        # IMPORTANT: without these, GitLab auto-scales Puma workers to the
+        # HOST's full CPU count (Docker Desktop often exposes all host cores
+        # to containers by default), which can balloon to 10+ GB of RAM on a
+        # modern multi-core laptop and starve nginx/workhorse of resources.
+        puma['worker_processes'] = 2
+        puma['per_worker_max_memory_mb'] = 850
+        sidekiq['max_concurrency'] = 5
+        gitaly['configuration'] = {
+          ruby: {
+            num_workers: 2,
+          },
+        }
+    volumes:
+      - gitlab_config:/etc/gitlab
+      - gitlab_logs:/var/log/gitlab
+      - gitlab_data:/var/opt/gitlab
+    mem_limit: 4g
+    cpus: 2
+    # GitLab CE 14.1 takes several minutes to become healthy on first boot.
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8929/-/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 20
+      start_period: 300s
+
+  miner:
+    build:
+      context: ./miner-docker-setup/miner-docker   
+      dockerfile: Dockerfile
+    container_name: a3-miner
+    depends_on:
+      - gitlab
+    volumes:
+      - ./swagger:/home/MINER/workdir/swagger:ro
+      - ./workdir:/home/MINER/workdir/run
+    stdin_open: true
+    tty: true
+
+volumes:
+  gitlab_config:
+  gitlab_logs:
+  gitlab_data:

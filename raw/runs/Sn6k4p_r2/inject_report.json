@@ -1,0 +1,113 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "0",
+    "-1"
+  ],
+  "extremes": null,
+  "inputs": {
+    "swagger": "/home/MINER/workdir/run/cases/scaling/specs/S_n6.yaml",
+    "grammar": "/home/MINER/workdir/run/cases/scaling/compiled/S_n6/grammar.py",
+    "dict": "/home/MINER/workdir/run/cases/scaling/dict_k4_nozero.json",
+    "grammar_sha256": "b92c65b0064470bc5a451a2cff96d2bda68b052d6057eec8b44f06e499410368",
+    "swagger_sha256": "0bc61b35f93d5986d8f332760fb35e790ada86837e99e7ac3c400382e8b81c94"
+  },
+  "outputs": {
+    "grammar_sha256": "1defbf96e8fe6907255f9704aa33cf5cbdc25edd6126dc5c08818a5107f97037",
+    "dict_sha256": "e2b8a0c3535c8a290324a09350fc9598abe8deea8b251ad4e4df46c06bd0897a"
+  },
+  "preprocessing_seconds": 0.025637,
+  "integer_params_in_spec": 6,
+  "integer_params_in_grammar": 6,
+  "decisions_by_location": {
+    "query": {
+      "total": 6,
+      "selected": 1
+    },
+    "body": {
+      "total": 0,
+      "selected": 0
+    },
+    "path": {
+      "total": 0,
+      "selected": 0
+    }
+  },
+  "selected": 1,
+  "decisions": [
+    {
+      "line": 20,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "p1",
+      "loc": "query",
+      "selected": true,
+      "reason": "spec declares minimum/maximum",
+      "tag": "bi_get_items_p1",
+      "candidates": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "0",
+        "-1",
+        "1000",
+        "1001"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 23,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "q1",
+      "loc": "query",
+      "selected": false,
+      "reason": "no declared bounds and name is not pagination/size-like"
+    },
+    {
+      "line": 26,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "q2",
+      "loc": "query",
+      "selected": false,
+      "reason": "no declared bounds and name is not pagination/size-like"
+    },
+    {
+      "line": 29,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "q3",
+      "loc": "query",
+      "selected": false,
+      "reason": "no declared bounds and name is not pagination/size-like"
+    },
+    {
+      "line": 32,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "q4",
+      "loc": "query",
+      "selected": false,
+      "reason": "no declared bounds and name is not pagination/size-like"
+    },
+    {
+      "line": 35,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "q5",
+      "loc": "query",
+      "selected": false,
+      "reason": "no declared bounds and name is not pagination/size-like"
+    }
+  ],
+  "combination_space_before": {
+    "GET /items": 4096
+  },
+  "combination_space_after": {
+    "GET /items": 8192
+  },
+  "engine_max_combinations": 20
+}

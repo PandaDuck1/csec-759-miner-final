@@ -1,0 +1,72 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "0",
+    "-1"
+  ],
+  "extremes": null,
+  "inputs": {
+    "swagger": "/home/MINER/workdir/run/cases/scaling/specs/S_n1.yaml",
+    "grammar": "/home/MINER/workdir/run/cases/scaling/compiled/S_n1/grammar.py",
+    "dict": "/home/MINER/workdir/run/cases/scaling/dict_k8_nozero.json",
+    "grammar_sha256": "cdff649b993d16dd0981fd37841677bd9b9f51055149613a32769fd9cf7de661",
+    "swagger_sha256": "d37723d0c5074546d4d4ecc9ac659c19ca22408d54eb3519ddc9d54a225e8511"
+  },
+  "outputs": {
+    "grammar_sha256": "b15109ffee105aa2940534df5a4bd7a4b2d6349522d8eb0f4e2fd464881595ce",
+    "dict_sha256": "bf95db721196abf72a86847a430bb43d0d2b82351437b2fddce0cdea4f61b27a"
+  },
+  "preprocessing_seconds": 0.024191,
+  "integer_params_in_spec": 1,
+  "integer_params_in_grammar": 1,
+  "decisions_by_location": {
+    "query": {
+      "total": 1,
+      "selected": 1
+    },
+    "body": {
+      "total": 0,
+      "selected": 0
+    },
+    "path": {
+      "total": 0,
+      "selected": 0
+    }
+  },
+  "selected": 1,
+  "decisions": [
+    {
+      "line": 20,
+      "endpoint": "/items",
+      "method": "get",
+      "param": "p1",
+      "loc": "query",
+      "selected": true,
+      "reason": "spec declares minimum/maximum",
+      "tag": "bi_get_items_p1",
+      "candidates": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "0",
+        "-1",
+        "1000",
+        "1001"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /items": 8
+  },
+  "combination_space_after": {
+    "GET /items": 12
+  },
+  "engine_max_combinations": 20
+}

@@ -1,0 +1,2006 @@
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:16.973: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:16.980: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:16 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:16.986: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:16.993: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:17.001: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:17.008: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:17.016: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:17.023: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:17.031: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:17.038: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:17.046: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:17.056: PayloadBodyChecker fuzzing valid True
+2026-11-23 20:50:17.064: PayloadBodyChecker fuzzing invalid True
+2026-11-23 20:50:17.070: PayloadBodyChecker start with examples True
+2026-11-23 20:50:17.079: PayloadBodyChecker size dep budget True
+2026-11-23 20:50:17.086: PayloadBodyChecker use feedback True
+2026-11-23 20:50:17.093: PayloadBodyChecker recipe None
+2026-11-23 20:50:17.099: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:17.106: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:17.113: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:17.120: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:17.129: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:17.418: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:17.428: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:17 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:17.439: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:17.450: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:17 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:17.459: Attempting to reproduce bug...
+2026-11-23 20:50:17.470: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:17.481: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:17 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:17.493: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:17.504: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:17 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:17.514: Done replaying sequence.
+2026-11-23 20:50:17.542: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:17.548: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:17.558: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:17.570: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:17.581: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:17.590: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:17.602: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:17.612: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:17.622: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:17.632: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:17.644: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:17.654: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:17.664: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:17.673: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 2)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:17.995: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:18.005: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:18.015: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:18.027: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:18.037: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:18.049: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:18.058: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:18.068: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:18.076: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:18.085: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:18.093: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:18.104: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:18.112: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:18.121: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:18.438: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:18.446: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:18 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:18.454: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:18.463: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:18 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:18.472: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:18.480: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:18.488: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:18.497: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:18.506: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:18.514: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:18.523: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:18.532: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:18.542: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:18.551: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:18.561: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:18.569: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:18.579: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:18.587: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:19.011: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:19.019: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:19 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:19.029: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:19.038: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:19 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:19.053: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:19.058: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:19.067: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:19.076: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:19.085: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:19.094: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:19.102: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:19.111: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:19.121: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:19.130: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:19.139: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:19.147: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:19.156: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:19.165: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:19.500: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:19.510: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:19 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:19.518: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:19.528: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:19 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:19.537: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:19.546: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:19.555: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:19.565: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:19.573: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:19.583: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:19.592: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:19.602: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:19.610: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:19.620: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:19.628: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:19.637: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:19.646: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:19.655: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:20.098: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:20.106: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:20 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:20.115: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:20.124: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:20 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:20.142: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:20.146: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:20.155: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:20.165: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:20.174: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:20.182: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:20.191: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:20.202: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:20.210: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:20.220: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:20.228: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:20.239: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:20.247: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:20.257: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:20.600: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:20.610: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:20 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:20.626: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:20.630: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:20.639: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:20.647: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:20.657: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:20.665: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:20.675: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:20.684: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:20.692: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:20.701: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:20.710: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:20.718: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:20.727: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:20.735: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:21.252: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:21.263: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:21 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:21.273: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:21.283: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:21 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:21.300: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:21.304: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:21.313: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:21.321: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:21.330: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:21.339: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:21.349: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:21.359: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:21.369: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:21.382: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:21.391: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:21.401: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:21.412: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:21.424: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:21.644: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:21.654: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:21 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:21.663: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:21.671: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:21.680: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:21.689: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:21.698: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:21.707: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:21.716: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:21.727: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:21.736: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:21.745: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:21.753: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:21.762: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:21.770: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:21.779: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:22.094: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:22.102: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:22 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:22.118: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:22.123: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:22.134: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:22.144: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:22.152: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:22.160: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:22.169: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:22.177: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:22.186: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:22.194: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:22.203: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:22.212: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:22.221: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:22.229: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:22.700: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:22.708: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:22 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:22.717: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:22.726: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:22 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:22.742: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:22.746: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:22.755: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:22.764: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:22.775: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:22.785: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:22.795: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:22.804: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:22.812: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:22.821: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:22.829: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:22.839: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:22.848: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:22.858: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:23.073: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:23.085: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:23 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:23.103: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:23.108: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:23.118: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:23.131: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:23.143: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:23.153: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:23.162: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:23.171: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:23.181: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:23.189: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:23.197: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:23.205: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:23.215: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:23.223: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:23.413: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:23.423: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:23.433: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:23.442: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:23.451: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:23.459: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:23.467: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:23.476: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:23.485: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:23.493: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:23.503: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:23.514: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:23.523: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:23.531: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:24.020: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:24.030: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:24.047: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:24.052: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:24.061: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:24.071: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:24.080: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:24.092: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:24.101: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:24.112: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:24.123: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:24.131: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:24.140: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:24.149: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:24.158: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:24.166: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:24.724: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:24.733: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:24 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:24.749: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:24.754: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:24.763: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:24.772: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:24.781: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:24.790: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:24.799: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:24.808: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:24.816: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:24.826: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:24.834: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:24.843: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:24.852: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:24.860: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:25.193: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:25.201: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:25 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:25.210: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:25.219: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:25 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:25.230: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:25.239: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:25.248: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:25.257: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:25.266: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:25.275: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:25.283: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:25.293: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:25.301: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:25.310: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:25.318: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:25.327: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:25.337: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:25.345: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:25.802: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:25.811: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:25 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:25.827: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:25.831: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:25.841: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:25.850: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:25.859: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:25.868: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:25.877: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:25.885: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:25.894: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:25.903: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:25.911: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:25.920: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:25.929: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:25.938: Checker: DataDrivenChecker kicks out
+
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:26.136: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:26.145: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:26 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:26.154: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:26.163: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:26.172: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:26.181: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:26.190: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:26.199: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:26.208: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:26.217: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:26.226: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:26.235: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:26.244: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:26.254: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:26.263: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:26.273: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:26.621: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:26.632: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:26 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:26.651: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:26.656: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:26.666: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:26.677: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:26.688: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:26.699: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:26.709: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:26.718: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:26.729: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:26.739: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:26.749: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:26.759: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:26.768: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:26.777: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:27.117: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:27.128: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:27.143: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:27.148: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:27.157: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:27.167: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:27.175: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:27.185: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:27.193: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:27.202: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:27.210: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:27.219: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:27.228: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:27.243: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:27.255: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:27.269: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:27.860: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:27.869: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:27.879: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:27.887: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:27.896: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:27.905: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:27 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:27.914: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:27.924: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:27.934: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:27.944: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:27.952: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:27.963: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:27.972: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:27.980: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:27.989: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:27.997: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:28.007: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:28.016: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:28.026: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:28.034: Checker: DataDrivenChecker kicks out
+
+
+Generation-4: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:28.736: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:28.747: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:28 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:28.765: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:28.769: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:28.779: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:28.789: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:28.800: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:28.809: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:28.819: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:28.828: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:28.840: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:28.849: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:28.860: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:28.869: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:28.878: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:28.887: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:29.320: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:29.331: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:29.347: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:29.352: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:29.362: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:29.372: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:29.383: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:29.393: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:29.404: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:29.415: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:29.425: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:29.435: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:29.445: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:29.455: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:29.465: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:29.474: Checker: DataDrivenChecker kicks out
+
+
+Generation-3: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:29.978: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:29.988: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:29 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:29.997: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:30.007: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:30.017: Sending: 'GET /api/v4/items?p1=1 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:30.027: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:30.036: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:30.045: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:30.054: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:30.065: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:30.075: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:30.084: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:30.093: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:30.103: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:30.113: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:30.122: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:30.131: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:30.140: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:30.150: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:30.159: Checker: DataDrivenChecker kicks out
+
+
+Generation-4: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 3 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 4 (Remaining candidate combinations: 3)
+	Request hash: 710653357a5e6a74efb33e60c61a009c48bee0f4
+
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+2026-11-23 20:50:30.832: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:30.843: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:30.854: Sending: 'GET /api/v4/items?p1=2 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:30.865: Received: 'HTTP/1.1 200 OK\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 17\r\n\r\n{"message": "ok"}'
+
+2026-11-23 20:50:30.875: Sending: 'GET /api/v4/items?p1=0 HTTP/1.1\r\nAccept: application/json\r\nHost: localhost:8099\r\nContent-Length: 0\r\nUser-Agent: restler/7.3.0\r\n\r\n'
+
+2026-11-23 20:50:30.887: Received: 'HTTP/1.1 500 Internal Server Error\r\nServer: BaseHTTP/0.6 Python/3.8.10\r\nDate: Mon, 23 Nov 2026 20:50:30 GMT\r\nContent-Type: application/json\r\nContent-Length: 40\r\n\r\n{"message": "500 Internal Server Error"}'
+
+2026-11-23 20:50:30.903: Checker: LeakageRuleChecker kicks in
+
+2026-11-23 20:50:30.908: Checker: LeakageRuleChecker kicks out
+
+2026-11-23 20:50:30.917: Checker: ResourceHierarchyChecker kicks in
+
+2026-11-23 20:50:30.927: Checker: ResourceHierarchyChecker kicks out
+
+2026-11-23 20:50:30.935: Checker: UseAfterFreeChecker kicks in
+
+2026-11-23 20:50:30.945: Checker: UseAfterFreeChecker kicks out
+
+2026-11-23 20:50:30.954: Checker: InvalidDynamicObjectChecker kicks in
+
+2026-11-23 20:50:30.964: Checker: InvalidDynamicObjectChecker kicks out
+
+2026-11-23 20:50:30.972: Checker: PayloadBodyChecker kicks in
+
+2026-11-23 20:50:30.982: Checker: PayloadBodyChecker kicks out
+
+2026-11-23 20:50:30.991: Checker: ExamplesChecker kicks in
+
+2026-11-23 20:50:31.000: Checker: ExamplesChecker kicks out
+
+2026-11-23 20:50:31.011: Checker: DataDrivenChecker kicks in
+
+2026-11-23 20:50:31.020: Checker: DataDrivenChecker kicks out
+
+
+Generation-2: Rendering Sequence-1
+
+	Request: 1 (Current combination: 1 / 3)
+		- restler_static_string: 'GET '
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'v4'
+		- restler_static_string: '/'
+		- restler_static_string: 'items'
+		- restler_static_string: '?'
+		- restler_static_string: 'p1='
+		+ restler_fuzzable_int: ['0', '1', '2']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: localhost:8099\r\n'
+		- restler_static_string: '\r\n'
+
+	Request: 2 (Remaining candidate combinations: 3)

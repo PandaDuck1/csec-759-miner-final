@@ -1,0 +1,12 @@
+ID,family,role,dict,mode,boundaries,extremes,budget_h,expected
+Hcb,Hc,commits BASELINE no-zero dict [1;10],dictP.json,baseline,,,0.25,no trigger (0 and -1 unreachable)
+Hcs,Hc,commits BASELINE stock RESTler dict [0;1] (just-edit-the-dictionary alternative),dictS.json,baseline,,,0.25,trigger (0 present; per_page=0 and page=0 reachable); -1 never sent
+Hcp,Hc,commits PROTOTYPE on no-zero dict,dictP.json,scoped,,,0.25,trigger (candidates 1;10;0;-1)
+Hcz,Hc,commits ABLATION -1 only,dictP.json,scoped,-1,,0.25,trigger only through page=-1; never per_page=0
+Hcx,Hc,commits POST-HOC int32 extremes,dictP.json,scoped,,int32,0.25,exploratory; trigger expected
+Hbb,Hb,branches BASELINE no-zero dict,dictP.json,baseline,,,0.25,no trigger
+Hbs,Hb,branches BASELINE stock dict [0;1],dictS.json,baseline,,,0.25,trigger via per_page=0
+Hbp,Hb,branches PROTOTYPE on no-zero dict,dictP.json,scoped,,,0.25,trigger via per_page=0
+Hbz,Hb,branches ABLATION -1 only,dictP.json,scoped,-1,,0.25,no trigger (-1 returns 200 on branches)
+Hkb,Hk,projects CONTROL baseline no-zero dict,dictP.json,baseline,,,0.1,no 5xx
+Hkp,Hk,projects CONTROL prototype (declared bounds 10-50),dictP.json,scoped,,,0.1,no 5xx; more 4xx (invalid values sent)

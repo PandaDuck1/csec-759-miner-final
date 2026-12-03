@@ -1,0 +1,42 @@
+swagger: "2.0"
+info:
+  title: GitLab list branches (held-out family Hb)
+  description: >
+    Single-endpoint, hand-authored spec (held-out family Hb), same style as gitlab-groups-bugs.yaml.
+    The project id / path is fixed so every request reaches the pagination code instead of failing
+    with 404.  Written AFTER the boundary probe (raw/probe_*.txt); see notes in the report.
+  version: "v4-heldout-Hb"
+host: gitlab.local:8929
+basePath: /api/v4
+schemes:
+  - http
+consumes:
+  - application/json
+produces:
+  - application/json
+securityDefinitions:
+  PrivateToken:
+    type: apiKey
+    name: PRIVATE-TOKEN
+    in: header
+security:
+  - PrivateToken: []
+
+paths:
+  /projects/2/repository/branches:
+    get:
+      operationId: listBranchesHeldOut
+      parameters:
+        - name: per_page
+          in: query
+          type: integer
+          required: false
+        - name: page
+          in: query
+          type: integer
+          required: false
+      responses:
+        '200':
+          description: OK
+        '500':
+          description: Internal Server Error (what the boundary probe found)

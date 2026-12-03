@@ -1,0 +1,26 @@
+################################################################################
+ main_driver_500
+
+ Hash: main_driver_500_48a6858d753ac9b6ed2c8aed438e5289a0e39a0b
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/v4/projects/2/repository/branches?per_page=10&page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\nAUTHORIZATION TOKEN\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 04:06:04 GMT\r\nContent-Type: application/json\r\nContent-Length: 742\r\nConnection: keep-alive\r\nVary: Accept-Encoding\r\nCache-Control: max-age=0, private, must-revalidate\r\nEtag: W/"c64203f12ab4774d1f9f767271478e93"\r\nLink: <http://gitlab.local:8929/api/v4/projects/2/repository/branches?id=2&page=1&per_page=10>; rel="first", <http://gitlab.local:8929/api/v4/projects/2/repository/branches?id=2&page=1&per_page=10>; rel="last"\r\nVary: Origin\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: SAMEORIGIN\r\nX-Next-Page: \r\nX-Page: 1\r\nX-Per-Page: 10\r\nX-Prev-Page: \r\nX-Request-Id: 01M839A6HTXQ08HYR1BRGPX7YE\r\nX-Runtime: 0.029863\r\nX-Total: 1\r\nX-Total-Pages: 1\r\nStrict-Transport-Security: max-age=63072000\r\nReferrer-Policy: strict-origin-when-cross-origin\r\n\r\n[{"name":"main","commit":{"id":"02bbc2ceb41266ab67583d27ec577e828eee7fbb","short_id":"02bbc2ce","created_at":"2026-11-22T20:26:15.000+00:00","parent_ids":null,"title":"Initial commit","message":"Initial commit","author_name":"Administrator","author_email":"admin@example.com","authored_date":"2026-11-22T20:26:15.000+00:00","committer_name":"Administrator","committer_email":"admin@example.com","committed_date":"2026-11-22T20:26:15.000+00:00","trailers":null,"web_url":"http://gitlab.local:8929/root/probe1/-/commit/02bbc2ceb41266ab67583d27ec577e828eee7fbb"},"merged":false,"protected":true,"developers_can_push":false,"developers_can_merge":false,"can_push":true,"default":true,"web_url":"http://gitlab.local:8929/root/probe1/-/tree/main"}]'
+
+-> GET /api/v4/projects/2/repository/branches?per_page=0 HTTP/1.1\r\nAccept: application/json\r\nHost: gitlab.local:8929\r\nAUTHORIZATION TOKEN\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 20
+PREVIOUS RESPONSE: 'HTTP/1.1 500 Internal Server Error\r\nServer: nginx\r\nDate: Mon, 23 Nov 2026 04:06:04 GMT\r\nContent-Type: application/json\r\nContent-Length: 39\r\nConnection: keep-alive\r\nCache-Control: no-cache\r\nVary: Origin\r\nX-Request-Id: 01M839A6K9VC1BF348J2BFMEZA\r\nX-Runtime: 0.026968\r\n\r\n{"message":"500 Internal Server Error"}'
+

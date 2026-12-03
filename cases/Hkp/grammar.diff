@@ -1,0 +1,11 @@
+--- grammar.py (compiled)
++++ grammar.py (boundary_inject)
+@@ -17,7 +17,7 @@
+     primitives.restler_static_string("projects"),
+     primitives.restler_static_string("?"),
+     primitives.restler_static_string("min_access_level="),
+-    primitives.restler_fuzzable_int("1"),
++    primitives.restler_custom_payload("bi_get_projects_min_access_level", quoted=False),
+     primitives.restler_static_string(" HTTP/1.1\r\n"),
+     primitives.restler_static_string("Accept: application/json\r\n"),
+     primitives.restler_static_string("Host: gitlab.local:8929\r\n"),

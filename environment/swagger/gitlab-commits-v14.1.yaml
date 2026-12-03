@@ -1,0 +1,391 @@
+swagger: "2.0"
+info:
+  title: GitLab Commits API (reconstructed subset)
+  description: >
+    Minimal Swagger 2.0 spec covering only the 13 Commits-API endpoints
+    that MINER's leftover grammar.py (restler_bin_atten/Compile/grammar.py)
+    shows were targeted in the paper's evaluation. GitLab did not ship an
+    official OpenAPI spec at v14.1.0 (grape-swagger was not yet in use;
+    see https://gitlab.com/gitlab-org/gitlab/-/issues/367937), so this was
+    hand-authored from GitLab's Commits API documentation/source
+    (lib/api/commits.rb) cross-checked against the closest available
+    tagged source (v14.5.2-ee) since an exact v14.1.0 snapshot of the
+    docs was not retrievable. DEVIATION: parameter definitions are from
+    a slightly later minor version (14.5.2 vs 14.1.0); document this in
+    your report's "Environment and deviations" section.
+  version: "v4-subset-commits"
+host: gitlab.local:8929
+basePath: /api/v4
+schemes:
+  - http
+consumes:
+  - application/json
+produces:
+  - application/json
+securityDefinitions:
+  PrivateToken:
+    type: apiKey
+    name: PRIVATE-TOKEN
+    in: header
+security:
+  - PrivateToken: []
+
+paths:
+  /projects/{id}/repository/commits:
+    get:
+      operationId: listCommits
+      parameters:
+        - $ref: '#/parameters/id'
+        - name: ref_name
+          in: query
+          type: string
+          required: false
+        - name: since
+          in: query
+          type: string
+          format: date-time
+          required: false
+        - name: until
+          in: query
+          type: string
+          format: date-time
+          required: false
+        - name: path
+          in: query
+          type: string
+          required: false
+        - name: author
+          in: query
+          type: string
+          required: false
+        - name: all
+          in: query
+          type: boolean
+          required: false
+        - name: with_stats
+          in: query
+          type: boolean
+          required: false
+        - name: first_parent
+          in: query
+          type: boolean
+          required: false
+        - name: order
+          in: query
+          type: string
+          enum: [default, topo]
+          required: false
+        - name: trailers
+          in: query
+          type: boolean
+          required: false
+      responses:
+        '200':
+          description: OK
+          schema:
+            type: array
+            items:
+              $ref: '#/definitions/Commit'
+    post:
+      operationId: createCommit
+      parameters:
+        - $ref: '#/parameters/id'
+        - name: body
+          in: body
+          required: true
+          schema:
+            type: object
+            required: [branch, commit_message, actions]
+            properties:
+              branch:
+                type: string
+              commit_message:
+                type: string
+              start_branch:
+                type: string
+              start_sha:
+                type: string
+              start_project:
+                type: string
+              author_email:
+                type: string
+              author_name:
+                type: string
+              stats:
+                type: boolean
+              force:
+                type: boolean
+              actions:
+                type: array
+                items:
+                  type: object
+                  required: [action, file_path]
+                  properties:
+                    action:
+                      type: string
+                      enum: [create, delete, move, update, chmod]
+                    file_path:
+                      type: string
+                    previous_path:
+                      type: string
+                    content:
+                      type: string
+                    encoding:
+                      type: string
+                      enum: [text, base64]
+                    last_commit_id:
+                      type: string
+                    execute_filemode:
+                      type: boolean
+      responses:
+        '201':
+          description: Created
+          schema:
+            $ref: '#/definitions/Commit'
+
+  /projects/{id}/repository/commits/{sha}:
+    get:
+      operationId: getCommit
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: stats
+          in: query
+          type: boolean
+          required: false
+      responses:
+        '200':
+          description: OK
+          schema:
+            $ref: '#/definitions/Commit'
+
+  /projects/{id}/repository/commits/{sha}/refs:
+    get:
+      operationId: getCommitRefs
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: type
+          in: query
+          type: string
+          enum: [branch, tag, all]
+          required: false
+        - name: per_page
+          in: query
+          type: integer
+          required: false
+        - name: page
+          in: query
+          type: integer
+          required: false
+      responses:
+        '200':
+          description: OK
+
+  /projects/{id}/repository/commits/{sha}/cherry_pick:
+    post:
+      operationId: cherryPickCommit
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: body
+          in: body
+          required: true
+          schema:
+            type: object
+            required: [branch]
+            properties:
+              branch:
+                type: string
+              dry_run:
+                type: boolean
+              message:
+                type: string
+      responses:
+        '201':
+          description: Created
+          schema:
+            $ref: '#/definitions/Commit'
+
+  /projects/{id}/repository/commits/{sha}/revert:
+    post:
+      operationId: revertCommit
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: body
+          in: body
+          required: true
+          schema:
+            type: object
+            required: [branch]
+            properties:
+              branch:
+                type: string
+              dry_run:
+                type: boolean
+      responses:
+        '201':
+          description: Created
+          schema:
+            $ref: '#/definitions/Commit'
+
+  /projects/{id}/repository/commits/{sha}/diff:
+    get:
+      operationId: getCommitDiff
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: unidiff
+          in: query
+          type: boolean
+          required: false
+      responses:
+        '200':
+          description: OK
+
+  /projects/{id}/repository/commits/{sha}/comments:
+    get:
+      operationId: getCommitComments
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+      responses:
+        '200':
+          description: OK
+
+  /projects/{id}/repository/commits/{sha}/discussions:
+    get:
+      operationId: getCommitDiscussions
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: per_page
+          in: query
+          type: integer
+          required: false
+        - name: page
+          in: query
+          type: integer
+          required: false
+      responses:
+        '200':
+          description: OK
+
+  /projects/{id}/repository/commits/{sha}/statuses:
+    get:
+      operationId: getCommitStatuses
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: ref
+          in: query
+          type: string
+          required: false
+        - name: stage
+          in: query
+          type: string
+          required: false
+        - name: name
+          in: query
+          type: string
+          required: false
+        - name: all
+          in: query
+          type: boolean
+          required: false
+      responses:
+        '200':
+          description: OK
+
+  /projects/{id}/statuses/{sha}:
+    post:
+      operationId: postCommitStatus
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+        - name: state
+          in: query
+          type: string
+          required: true
+          enum: [pending, running, success, failed, canceled]
+        - name: ref
+          in: query
+          type: string
+          required: false
+        - name: name
+          in: query
+          type: string
+          required: false
+        - name: target_url
+          in: query
+          type: string
+          required: false
+        - name: description
+          in: query
+          type: string
+          required: false
+        - name: coverage
+          in: query
+          type: number
+          required: false
+        - name: pipeline_id
+          in: query
+          type: integer
+          required: false
+      responses:
+        '201':
+          description: Created
+
+  /projects/{id}/repository/commits/{sha}/merge_requests:
+    get:
+      operationId: getCommitMergeRequests
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+      responses:
+        '200':
+          description: OK
+
+  /projects/{id}/repository/commits/{sha}/signature:
+    get:
+      operationId: getCommitSignature
+      parameters:
+        - $ref: '#/parameters/id'
+        - $ref: '#/parameters/sha'
+      responses:
+        '200':
+          description: OK
+
+parameters:
+  id:
+    name: id
+    in: path
+    type: integer
+    required: true
+    description: The ID of the project (numeric project ID)
+  sha:
+    name: sha
+    in: path
+    type: string
+    required: true
+    description: The commit hash or name of a repository branch or tag
+
+definitions:
+  Commit:
+    type: object
+    properties:
+      id:
+        type: string
+      short_id:
+        type: string
+      title:
+        type: string
+      author_name:
+        type: string
+      author_email:
+        type: string
+      created_at:
+        type: string
+      message:
+        type: string

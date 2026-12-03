@@ -1,0 +1,9 @@
+ID,role,dict,mode,boundaries,expected
+Pb,primary A2 failed case - BASELINE,dictP.json,baseline,,no trigger in 30 min (dictionary [1;10] cannot send per_page=0)
+Pp,primary A2 failed case - PROTOTYPE,dictP.json,scoped,,trigger in all runs (per_page candidates [1;10;0;-1])
+Cb,matched control - BASELINE,dictC.json,baseline,,trigger in all runs (zero already in shared dictionary)
+Cp,matched control - PROTOTYPE,dictC.json,scoped,,trigger in all runs; no regression vs Cb
+Vb,additional variant - BASELINE,dictV.json,baseline,,trigger (zero present but diluted among 9 values)
+Vp,additional variant - PROTOTYPE,dictV.json,scoped,,trigger; no improvement expected (per_page list identical to shared list)
+Pz,ABLATION no-zero (inject -1 only),dictP.json,scoped,-1,no trigger (same custom-payload code path but 0 never offered)
+Pa,ABLATION scoping off (all integer params),dictP.json,all,,trigger but more 400 responses than Pp (min_access_level=0 -> 400)

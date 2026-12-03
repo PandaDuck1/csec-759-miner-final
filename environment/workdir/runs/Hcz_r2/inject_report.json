@@ -1,0 +1,78 @@
+{
+  "tool": "boundary_inject.py",
+  "mode": "scoped",
+  "boundaries": [
+    "-1"
+  ],
+  "extremes": null,
+  "inputs": {
+    "swagger": "/home/MINER/workdir/run/cases/heldout/specs/Hc.yaml",
+    "grammar": "/home/MINER/workdir/run/cases/heldout/compiled/Hc/grammar.py",
+    "dict": "/home/MINER/workdir/run/cases/dictP.json",
+    "grammar_sha256": "085a42710a415ad9ce4200fbcd4c2245ec4693e51ba364c9285bcc214acc3e0e",
+    "swagger_sha256": "90278a2bf98baa716d8114c2133fe710cc337fabc9f7bafb38647581b1b08ea7"
+  },
+  "outputs": {
+    "grammar_sha256": "402fca7e58f02f6e1ecca928373f74c718fac70bc54cb08d92c2300ab4ec446c",
+    "dict_sha256": "1ef512771debb5ee7073e071f45f26ac25fc97aa6248ce904b43459194f66fee"
+  },
+  "preprocessing_seconds": 0.024761,
+  "integer_params_in_spec": 2,
+  "integer_params_in_grammar": 2,
+  "decisions_by_location": {
+    "query": {
+      "total": 2,
+      "selected": 2
+    },
+    "body": {
+      "total": 0,
+      "selected": 0
+    },
+    "path": {
+      "total": 0,
+      "selected": 0
+    }
+  },
+  "selected": 2,
+  "decisions": [
+    {
+      "line": 26,
+      "endpoint": "/projects/2/repository/commits",
+      "method": "get",
+      "param": "per_page",
+      "loc": "query",
+      "selected": true,
+      "reason": "name matches pagination/size pattern",
+      "tag": "bi_get_projects_2_repository_commits_per_page",
+      "candidates": [
+        "1",
+        "10",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    },
+    {
+      "line": 29,
+      "endpoint": "/projects/2/repository/commits",
+      "method": "get",
+      "param": "page",
+      "loc": "query",
+      "selected": true,
+      "reason": "name matches pagination/size pattern",
+      "tag": "bi_get_projects_2_repository_commits_page",
+      "candidates": [
+        "1",
+        "10",
+        "-1"
+      ],
+      "original": "primitives.restler_fuzzable_int(\"1\"),"
+    }
+  ],
+  "combination_space_before": {
+    "GET /projects/2/repository/commits": 4
+  },
+  "combination_space_after": {
+    "GET /projects/2/repository/commits": 9
+  },
+  "engine_max_combinations": 20
+}
